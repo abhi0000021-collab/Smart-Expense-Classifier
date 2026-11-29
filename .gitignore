@@ -1,0 +1,17 @@
+# PyCharm files
+.idea/
+*.iml
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+
+# Generated models
+*.pkl
